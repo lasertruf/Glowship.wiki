@@ -34,10 +34,11 @@ Follow these steps:
 
 Points to remember :
 1. Your pull requests should have a title describing the changes you've made. It makes it easy for the reviewer to get an idea about your pull request. 
-  -How to write a title :
-    - If its a  new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
-    - If its a  fix add FIX  before your title. Ex. "FIX : Login UI"
-    - If you're still working on the changes, add [WIP] before your title. Ex. "[WIP] FEAT : Login UI"
+
+- How to write a title :
+  - If its a  new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
+  - If its a  fix add FIX  before your title. Ex. "FIX : Login UI"
+  - If you're still working on the changes, add [WIP] before your title. Ex. "[WIP] FEAT : Login UI"
 2. Explain your pull request in brief, keep it  detailed and to the point.
 3. Add screenshots, GIFs, etc for the reviewer's better understanding of your changes.
 
