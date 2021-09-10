@@ -12,12 +12,6 @@ After you make the changes to the file, you want your changes to be merged with 
 Here comes the role of "Pull Requests".
 You will need to create a pull request to discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
 
-### But why is it called Pull Request if I am pushing my code?
-Because its not you its them!
-Pull requests are sent to the owner of the repository requesting them to merge your changes with their existing code base by you.
-Simply said, its a request(made by you) to pull your contributions and merge with their repository.
-
-
 ### Okay, but how do I create a pull request? Explained in a manner even 'you' can create one. 
 Follow these steps:
 1. Fork the repository (top right corner fork button) you want to contribute to.
@@ -31,6 +25,7 @@ Follow these steps:
 9. That's it. Its that simple.
 
 ### Creating Pull Requests for Lattice
+Standards to follow while creating pull requests at Lattice.
 
 Points to remember :
 1. Your pull requests should have a title describing the changes you've made. It makes it easy for the reviewer to get an idea about your pull request. 
@@ -39,6 +34,25 @@ Points to remember :
   - If its a  new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
   - If its a  fix add FIX  before your title. Ex. "FIX : Login UI"
   - If you're still working on the changes, add [WIP] before your title. Ex. "[WIP] FEAT : Login UI"
+  - If your code is related to configurations. Prefix with [BUILD CONFIG]
+  - If your code is related to Related to documentation. Prefix with [DOCS] 
+
 2. Explain your pull request in brief, keep it  detailed and to the point.
 3. Add screenshots, GIFs, etc for the reviewer's better understanding of your changes.
+4. Don't forget to tag the accounts you want a review from. Ex. "@username"
+5. Be mindful about the branches you are adding your pull requests to.
 
+##FAQs and Misc Issues
+### Why is it called 'Pull' Request if I am 'Push'ing my code?
+Because its not you its them!
+Pull requests are sent to the owner of the repository requesting them to merge your changes with their existing code base by you.
+Simply said, its a request (you make) to pull your contributions and merge with their repository.
+
+### DO NOT PULL THE FORKED REPOSITORY INTO YOUR WORKING DIRECTORY ON YOUR LOCAL COMPUTER
+Create a separate folder on your local machine for the forked repository and make changes there or copy your files there.
+Running git pull commands may erase all your working directory files.
+Once you have set up the remote and branch, you can work normally with git after your data is in sync with GitHub.
+
+
+### A YouTube Tutorial - (by an Indian guy obviously)
+<https://www.youtube.com/watch?v=e3bjQX9jIBk>
