@@ -1,6 +1,6 @@
 Before we begin, what exactly is a Pull Request?
 
-### GitHub Pull Requests
+### 🗄️  GitHub Pull Requests
 Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
 
 In layman's terms :
@@ -12,7 +12,11 @@ After you make the changes to the file, you want your changes to be merged with 
 Here comes the role of "Pull Requests".
 You will need to create a pull request to discuss and review the potential changes with collaborators and add follow-up commits before your changes are merged into the base branch.
 
-### Okay, but how do I create a pull request? Explained in a manner even 'you' can create one. 
+------
+
+### 😕  Okay, but how do I create a pull request? 
+(Explained in a manner even 'you' can create one) 
+
 Follow these steps:
 1. Fork the repository (top right corner fork button) you want to contribute to.
 2. A new repository will be now be added in your GitHub account with the same name as the one you want to contribute.
@@ -23,19 +27,19 @@ Follow these steps:
 7. Select pull request and create a new pull request.
 8. Add title and message describing your pull request and submit.
 9. That's it. Its that simple.
-
-### Creating Pull Requests for Lattice
+--------
+### 😃  Creating Pull Requests for Lattice
 Standards to follow while creating pull requests at Lattice.
 
-Points to remember :
+### 📝  Points to remember :
 1. Your pull requests should have a title describing the changes you've made. It makes it easy for the reviewer to get an idea about your pull request. 
 
-  ### 🖊️  How to write a title :
-  - If its a new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
-  - If its a fix add FIX  before your title. Ex. "FIX : Login UI"
-  - If you're still working on the changes, add [WIP] before your title. Ex. "[WIP] FEAT : Login UI"
-  - If your code is related to configurations. Prefix with [BUILD CONFIG]
-  - If your code is related to Related to documentation. Prefix with [DOCS] 
+    #### 🖊️  How to write a title :
+      - If its a new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
+      - If its a fix add FIX  before your title. Ex. "FIX : Login UI"
+      - If you're still working on the changes, add [WIP] before your title. Ex. "[WIP] FEAT : Login UI"
+      - If your code is related to configurations. Prefix with [BUILD CONFIG]
+      - If your code is related to Related to documentation. Prefix with [DOCS] 
 
 2. Explain your pull request in brief, keep it  detailed and to the point.
 3. Add screenshots, GIFs, etc for the reviewer's better understanding of your changes.
