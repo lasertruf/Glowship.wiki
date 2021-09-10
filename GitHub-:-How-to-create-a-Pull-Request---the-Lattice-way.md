@@ -30,9 +30,9 @@ Standards to follow while creating pull requests at Lattice.
 Points to remember :
 1. Your pull requests should have a title describing the changes you've made. It makes it easy for the reviewer to get an idea about your pull request. 
 
-- How to write a title :
-  - If its a  new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
-  - If its a  fix add FIX  before your title. Ex. "FIX : Login UI"
+  ### 🖊️  How to write a title :
+  - If its a new feature add FEATURE or FEAT before your title. Ex. "FEAT : Login UI"
+  - If its a fix add FIX  before your title. Ex. "FIX : Login UI"
   - If you're still working on the changes, add [WIP] before your title. Ex. "[WIP] FEAT : Login UI"
   - If your code is related to configurations. Prefix with [BUILD CONFIG]
   - If your code is related to Related to documentation. Prefix with [DOCS] 
@@ -40,19 +40,21 @@ Points to remember :
 2. Explain your pull request in brief, keep it  detailed and to the point.
 3. Add screenshots, GIFs, etc for the reviewer's better understanding of your changes.
 4. Don't forget to tag the accounts you want a review from. Ex. "@username"
-5. Be mindful about the branches you are adding your pull requests to.
+5. Be mindful about the branches you are selecting while creating pull requests.
 
-##FAQs and Misc Issues
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+## FAQs and Misc Issues 
 ### Why is it called 'Pull' Request if I am 'Push'ing my code?
 Because its not you its them!
 Pull requests are sent to the owner of the repository requesting them to merge your changes with their existing code base by you.
 Simply said, its a request (you make) to pull your contributions and merge with their repository.
 
-### DO NOT PULL THE FORKED REPOSITORY INTO YOUR WORKING DIRECTORY ON YOUR LOCAL COMPUTER
+### DO NOT PULL THE FORKED REPOSITORY INTO YOUR WORKING DIRECTORY ON YOUR LOCAL MACHINE
 Create a separate folder on your local machine for the forked repository and make changes there or copy your files there.
 Running git pull commands may erase all your working directory files.
 Once you have set up the remote and branch, you can work normally with git after your data is in sync with GitHub.
 
 
-### A YouTube Tutorial - (by an Indian guy obviously)
-<https://www.youtube.com/watch?v=e3bjQX9jIBk>
+### A YouTube Tutorial (by an 🇮🇳 Indian guy obviously)
+<https://www.youtube.com/watch?v=e3bjQX9jIBk> - Git Github Tutorial 10: What is Pull Request?
